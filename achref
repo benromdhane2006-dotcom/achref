@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8" />
+<title>Formulaire Feedback</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background: #f5f5f5;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    .form-box {
+        background: #fff;
+        width: 350px;
+        padding: 25px;
+        border-radius: 12px;
+        box-shadow: 0 0 12px rgba(0,0,0,0.12);
+    }
+
+    .form-box h2 {
+        margin: 0 0 15px;
+        text-align: center;
+    }
+
+    .field {
+        margin-bottom: 18px;
+    }
+
+    label {
+        display: block;
+        margin-bottom: 6px;
+        font-weight: bold;
+    }
+
+    select, textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        font-size: 14px;
+    }
+
+    textarea {
+        resize: none;
+        height: 80px;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        background: #007bff;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        font-size: 15px;
+        cursor: pointer;
+    }
+
+    button:hover {
+        background: #005ecb;
+    }
+</style>
+</head>
+<body>
+
+<div class="form-box">
+    <h2>Feedback Form</h2>
+    <form>
+
+        <!-- Question 1 -->
+        <div class="field">
+            <label>3ejbk l projet?</label>
+            <select name="like_project" required>
+                <option value="">Ikhtar...</option>
+                <option value="yes">Ey</option>
+                <option value="no">Ey</option>
+            </select>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="field">
+            <label>Walit ta3ref ta3mel CV?</label>
+            <select name="know_cv" required>
+                <option value="">Ikhtar...</option>
+                <option value="yes">Ey</option>
+                <option value="no">Le</option>
+            </select>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="field">
+            <label>A3tini rayek 3al projet</label>
+            <textarea name="feedback" placeholder="ekteb eli t7eb..." required></textarea>
+        </div>
+
+        <button type="submit">Submit</button>
+
+    </form>
+</div>
+
+</body>
+</html>
